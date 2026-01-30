@@ -1,0 +1,9 @@
+
+EDA Summary:
+- Dataset loaded and structure checked
+- Descriptive statistics generated
+- Missing values analyzed
+- Distributions visualized using histograms
+- Outliers detected using IQR method
+- Outliers capped to reduce extreme impact
+- Correlation matrix analyzed
